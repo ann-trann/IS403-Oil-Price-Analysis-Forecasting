@@ -1,0 +1,14 @@
+Final_Data.csv - Data dùng để chạy mô hình
+STT	Tên biến
+1	Month
+2	GDP
+3	USD_EUR_Price
+4	USD_Dollar_Index
+5	GPRHC_USA
+6	Ending_Stocks (Thousand Barrels)
+7	Exports_Crude_Oil (Thousand Barrels)
+8	Imports_Crude_Oil (Thousand Barrels)
+9	Product_Supplied (Thousand Barrels per Day)
+10	Cushing_OK_Ending_Stocks  (Thousand Barrels)
+11	Cushing_OK_WTI_Spot_Price (Dollars per Barrel) - Biến mục tiêu
+

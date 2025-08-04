@@ -1,0 +1,19 @@
+Merged_Data.csv - Data dùng để trực quan hóa
+1	Month	Tháng
+2	GDP	GDP (Gross Domestic Product)
+3	USD_EUR_Price	Dữ liệu lịch sử tỷ giá USD/EUR (USD_EUR Historical Data)
+4	GPRHC_USA	GPR (Geopolitical Risk Index)
+5	USD_Dollar_Index	Dữ liệu lịch sử của Chỉ số Đô la Mỹ (US Dollar Index Historical Data)
+6	Product_Supplied (Thousand Barrels per Day)	Lượng xăng thành phẩm được cung cấp tại Mỹ (U.S. Product Supplied of Finished Motor Gasoline)
+7	Exports_Crude_Oil (Thousand Barrels)	Xuất khẩu dầu thô của Mỹ (U.S. Exports of_Crude Oil)
+8	Imports_Crude_Oil (Thousand Barrels)	Nhập khẩu dầu thô của Mỹ (U.S. Imports of_Crude Oil)
+9	Imports_from_OPEC (Thousand Barrels)	Nhập khẩu dầu thô của Mỹ từ các nước OPEC (U.S. Imports from OPEC Countries of Crude Oil)
+10	Imports_from_Non-OPEC (Thousand Barrels)	Nhập khẩu dầu thô của Mỹ từ các nước ngoài OPEC (U.S. Imports from Non-OPEC Countries of Crude Oil)
+11	Imports_from_Persian_Gulf (Thousand Barrels)	Nhập khẩu dầu thô của Mỹ từ các nước Vịnh Ba Tư (U.S. Imports from Persian Gulf Countries of Crude Oil)
+12	Field_Production (Thousand Barrels)	Sản lượng khai thác dầu thô tại Mỹ (U.S. Field Production of Crude Oil)
+13	First_Purchase_Price (Dollars per Barrel)	Giá mua đầu tiên của dầu thô tại Mỹ (U.S. Crude Oil First Purchase Price)
+14	Landed_Costs (Dollars per Barrel)	Chi phí dầu thô nhập khẩu tại Mỹ (U.S. Landed Costs of Crude Oil)
+15	Ending_Stocks (Thousand Barrels)	Dự trữ dầu thô cuối kỳ của Mỹ (U.S. Ending Stocks of Crude Oil)
+16	Cushing_OK_Ending_Stocks (Thousand Barrels)	Dự trữ dầu cuối kỳ tại Cushing, Oklahoma (Cushing OK Ending Stocks of Crude Oil)
+17	Cushing_OK_WTI_Spot_Price (Dollars per Barrel)	Giá giao ngay dầu WTI tại Cushing, Oklahoma (Cushing OK WTI Spot Price FOB)
+
